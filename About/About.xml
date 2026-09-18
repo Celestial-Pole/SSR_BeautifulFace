@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>[SSR]Beautifui Face 面部美化</name>
+	<author>Nesi,Celestial Pole</author>
+	<packageId>SSR.Face</packageId>
+	<url></url>
+	<supportedVersions>
+		<li>1.4</li>
+		<li>1.5</li>
+		<li>1.6</li>
+	</supportedVersions>
+	<description>
+		用全新的美术风格替换了原版的面部和发型
+		With a new art style to replace the original face and hair style.
+	</description>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+</ModMetaData>
